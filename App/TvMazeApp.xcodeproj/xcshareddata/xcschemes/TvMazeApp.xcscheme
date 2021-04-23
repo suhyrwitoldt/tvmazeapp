@@ -48,6 +48,16 @@
                ReferencedContainer = "container:../TvMazeAppLib">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "PaginationSinkTests"
+               BuildableName = "PaginationSinkTests"
+               BlueprintName = "PaginationSinkTests"
+               ReferencedContainer = "container:../TvMazeAppLib">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
