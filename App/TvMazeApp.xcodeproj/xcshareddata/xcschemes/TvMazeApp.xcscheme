@@ -32,9 +32,9 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "TvMazeAppLibTests"
-               BuildableName = "TvMazeAppLibTests"
-               BlueprintName = "TvMazeAppLibTests"
+               BlueprintIdentifier = "ApiClientTests"
+               BuildableName = "ApiClientTests"
+               BlueprintName = "ApiClientTests"
                ReferencedContainer = "container:../TvMazeAppLib">
             </BuildableReference>
          </TestableReference>
@@ -42,9 +42,9 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "ApiClientTests"
-               BuildableName = "ApiClientTests"
-               BlueprintName = "ApiClientTests"
+               BlueprintIdentifier = "ShowFeatureTests"
+               BuildableName = "ShowFeatureTests"
+               BlueprintName = "ShowFeatureTests"
                ReferencedContainer = "container:../TvMazeAppLib">
             </BuildableReference>
          </TestableReference>
